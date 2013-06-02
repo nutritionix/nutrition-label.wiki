@@ -17,59 +17,65 @@ NOTE 3: some pages have 2 versions so you should check them by supplying the cor
 ***
 ***
 
-nix.com (2 versions. 1 for guest and 1 for logged in users)
+nix.com (2 versions. 1 for guest and 1 for logged in users)<br/><br/>
 
-nix.com/<b>location_name</b>
-nix.com/user/username
+nix.com/<b>location_name</b><br/>
+nix.com/user/<b>username</b><br/><br/>
 
-nix.com/location_name/nutrition-calculator (2 versions, coming soon page and the actual calculator page)
-nix.com/location_name/nutrition-calculator/premium (2 versions, coming soon page and the actual calculator page)
-nix.com/m/meal_key
-nix.com/build/meal_key
+nix.com/<b>location_name</b>/nutrition-calculator (2 versions, coming soon page and the actual calculator page)<br/>
+nix.com/<b>location_name</b>/nutrition-calculator/premium (2 versions, coming soon page and the actual calculator page)<br/>
+nix.com/m/<b>meal_key</b><br/>
+nix.com/build/<b>meal_key</b><br/><br/>
 
-nix.com/location_name/menu
-nix.com/location_name/menu/premium
-nix.com/location_name/menu/special-diet
-nix.com/location_name/menu/special-diet/premium
-nix.com/location_name/item_webname
+nix.com/<b>location_name</b>/menu<br/>
+nix.com/<b>location_name</b>/menu/premium<br/>
+nix.com/<b>location_name</b>/menu/special-diet<br/>
+nix.com/<b>location_name</b>/menu/special-diet/premium<br/>
+nix.com/<b>location_name</b>/<b>item_webname</b><br/><br/>
 
-nix.com/location_name/restaurant/menu/interactiveMenu - normal interactive menu page - not all pages are setuped for this yet
-nix.com/location_name/menu/premium - premium interactive menu page - not all pages are setuped for this yet
+nix.com/<b>location_name</b>/restaurant/menu/interactiveMenu - normal interactive menu page - not all pages are setuped for this yet<br/>
+nix.com/<b>location_name</b>/menu/premium - premium interactive menu page - not all pages are setuped for this yet<br/><br/>
 
-nix.com/location_name/tag/tag_name
+nix.com/<b>location_name</b>/tag/<b>tag_name</b><br/><br/>
 
-nix.com/location_name/portal
+nix.com/<b>location_name</b>/portal<br/><br/>
 
-nix.com/location_name/ingredients [[currently, this is the same as the menu page]]
-nix.com/location_name/ingredient/ingredient_id/ingredient_webname
+nix.com/<b>location_name</b>/ingredients (currently, this is the same as the menu page)<br/>
+nix.com/<b>location_name</b>/ingredient/<b>ingredient_id</b>/<b>ingredient_webname</b><br/><br/>
 
-nix.com/search?q=search_term
+nix.com/search?q=<b>search_term</b><br/>
+nix.com/search/item/<b>api_item_id</b><br/><br/>
 
-nix.com/forgot/forgot_key (2 versions, key is valid or not)
-nix.com/activate/activate_key (2 versions, key is valid or not)
+nix.com/label/item/<b>item_id</b><br/>
+nix.com/label_small/item/<b>item_id</b><br/>
+nix.com/label/ingredient/<b>ingredient_id</b><br/>
+nix.com/label_small/ingredient/<b>ingredient_id</b><br/>
+nix.com/label/popup/<b>location_id</b>/<b>remote_id</b><br/><br/>
 
-nix.com/expert
-nix.com/expert2/id/hash
+nix.com/forgot/<b>forgot_key</b> (2 versions, key is valid or not)<br/>
+nix.com/activate/<b>activate_key</b> (2 versions, key is valid or not)<br/><br/>
 
-nix.com/about
-nix.com/api
-nix.com/contact
-nix.com/demo
-nix.com/nutrition-calculator
-nix.com/products
-nix.com/pledge
-nix.com/premium/implementation
-nix.com/privacy
-nix.com/restaurant-features
-nix.com/restaurant-list => can only be accessed by menuAdmins (users who have access to all restaurants)
-nix.com/restaurants
-nix.com/settings
-nix.com/sitemap
-nix.com/submit
-nix.com/submit?type=individual
-nix.com/submit?type=business
-nix.com/terms
-nix.com/weight-tracker
+nix.com/expert<br/>
+nix.com/expert2/<b>id</b>/<b>hash</b><br/><br/>
 
-nix.com/sitemap.xml
+nix.com/about<br/>
+nix.com/api<br/>
+nix.com/contact<br/>
+nix.com/demo<br/>
+nix.com/nutrition-calculator<br/>
+nix.com/products<br/>
+nix.com/pledge<br/>
+nix.com/premium/implementation<br/>
+nix.com/privacy<br/>
+nix.com/restaurant-features<br/>
+nix.com/restaurant-list => can only be accessed by menuAdmins (users who have access to all restaurants)<br/>
+nix.com/restaurants<br/>
+nix.com/settings<br/>
+nix.com/sitemap<br/>
+nix.com/submit<br/>
+nix.com/submit?type=individual<br/>
+nix.com/submit?type=business<br/>
+nix.com/terms<br/>
+nix.com/weight-tracker<br/><br/>
 
+nix.com/sitemap.xml<br/>
