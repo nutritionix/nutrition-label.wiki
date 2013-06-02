@@ -19,7 +19,7 @@ NOTE 3: some pages have 2 versions so you should check them by supplying the cor
 
 nix.com (2 versions. 1 for guest and 1 for logged in users)
 
-nix.com/**location_name**
+nix.com/<b>location_name</b>
 nix.com/user/username
 
 nix.com/location_name/nutrition-calculator (2 versions, coming soon page and the actual calculator page)
