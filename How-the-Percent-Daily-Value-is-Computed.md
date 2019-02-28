@@ -14,16 +14,24 @@ The formula used is:
 
 Nutrition Attribute | Daily Value
 --- | ---
-Total Fat | 65
+Total Fat (legacy and 2018 version) | 65
+Total Fat (uk version) | 70
 Saturated Fat | 20
 Cholesterol | 300
 Sodium | 2400
-Potassium | 3500
-Total Carbohydrate | 300
+Potassium (legacy version) | 3500
+Potassium (2018 version) | 4700
+Total Carbohydrate (legacy and 2018 version) | 300
+Total Carbohydrate (uk version) | 260
 Dietary Fiber | 25
 Calcium | 1000
 Iron | 18
-Vitamin D | 400
+Vitamin D | 20
 Added Sugar | 50
-
+Sugar (legacy and 2018 version) | 100
+Sugar (uk 2018 version) | 90
+Energy (kj) | 8400
+Energy (kCal) | 2000
+Protein (uk 2018 version) | 50
+Salt (uk 2018 version) | 6
 
