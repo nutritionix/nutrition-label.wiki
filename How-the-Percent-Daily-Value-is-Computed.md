@@ -10,7 +10,8 @@ The formula used is:
 
 * `Calorie Intake` has a default value of `2000` but it can be changed using the plugin option `calorieIntake`
 
-* For the `Daily Value`, see the table below ([reference](https://www.fda.gov/Food/GuidanceRegulation/GuidanceDocumentsRegulatoryInformation/LabelingNutrition/ucm064928.htm))
+* For the `Daily Value`, see the table below ([reference 1](https://www.fda.gov/Food/GuidanceRegulation/GuidanceDocumentsRegulatoryInformation/LabelingNutrition/ucm064928.htm) 
+, [reference 2](https://github.com/mattsilvllc/Nutritionix-Yii/issues/3511))
 
 Nutrition Attribute | Daily Value
 --- | ---
