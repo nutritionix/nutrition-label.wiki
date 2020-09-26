@@ -1,4 +1,4 @@
-[**this is acopy of this internal wiki entry**](https://github.com/mattsilvllc/Nutritionix-Yii/wiki/UK-Label-Rounding-Rule-and-the-Difference-Between-the-UK-Label-Compared-to-the-Legacy-and-2018-Label). This means that there are a few links that are for a private repo
+[**this is a copy of this internal wiki entry**](https://github.com/mattsilvllc/Nutritionix-Yii/wiki/UK-Label-Rounding-Rule-and-the-Difference-Between-the-UK-Label-Compared-to-the-Legacy-and-2018-Label). This means that there are a few links that are for a private repo
 
 the main task for this is https://github.com/mattsilvllc/Nutritionix-Yii/issues/351
 
