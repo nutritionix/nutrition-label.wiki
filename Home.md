@@ -1,6 +1,6 @@
 Welcome to the nutrition-label wiki!
 
-* [FDA Rounding Feature Basis](http://www.fda.gov/Food/GuidanceRegulation/GuidanceDocumentsRegulatoryInformation/LabelingNutrition/ucm064932.htm)
+* [FDA Rounding Feature Basis (see page 129 to 130)](https://drive.google.com/file/d/1FPBfWYbXSkM_eEt8b_x2EZS1N6IMzHhW/view?usp=sharing)
 
 * [[Difference Between the Legacy and the 2018 Label]]
 
