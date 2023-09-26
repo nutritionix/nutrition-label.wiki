@@ -13,21 +13,21 @@ The formula used is:
 * For the `Daily Value`, see the table below ([reference 1](https://www.fda.gov/Food/GuidanceRegulation/GuidanceDocumentsRegulatoryInformation/LabelingNutrition/ucm064928.htm) 
 , [reference 2](https://github.com/mattsilvllc/Nutritionix-Yii/issues/3511))
 
-Nutrition Attribute | Legacy DV | 2018 DV | Canada DV | UK DV
---- | --- | --- | --- | ---
-Total Fat | 65 | 78 | 65 | 70
-Saturated Fat | 20 | 20 | 20 | 20
-Cholesterol | 300 | 300 | 300 | N/A
-Sodium | 2400 | 2300 | 2400 | N/A
-Potassium | 4700 | 4700 | N/A | N/A
-Total Carbohydrate | 300 | 275 | 300 | 260
-Dietary Fiber | 25 | 28 | 25 | 25
-Calcium | 1300 | 1300 | 1100 | N/A
-Iron | 18 | 18 | 14 | N/A
-Vitamin D | 20 | 20 | N/A | N/A
-Added Sugar | 50 | 50 | N/A | N/A
-Sugar | N/A | N/A | 100 | 90
-Protein | N/A | N/A | N/A | 50
-Salt | N/A | N/A | N/A | 6
-Energy (kCal) | N/A | N/A | N/A | 2000
-Energy (kj) | N/A | N/A | N/A | 8400
+Nutrition Attribute | Legacy DV | 2018 DV | Canada DV | Canada 2018 DV | UK DV
+--- | --- | --- | --- | --- | ---
+Total Fat | 65 | 78 | 65 | 75 | 70
+Saturated Fat | 20 | 20 | 20 | 20 | 20
+Cholesterol | 300 | 300 | 300 | 300 | N/A
+Sodium | 2400 | 2300 | 2400 | 2300 | N/A
+Potassium | 4700 | 4700 | 3500 | 3400 | N/A
+Total Carbohydrate | 300 | 275 | 300 | N/A | 260
+Dietary Fiber | 25 | 28 | 25 | 28 | N/A
+Calcium | 1300 | 1300 | 1100 | 1300 | N/A
+Iron | 18 | 18 | 14 | 18 | N/A
+Vitamin D | 20 | 20 | 5 | 20 | N/A
+Added Sugar | N/A | 50 | N/A | N/A | N/A
+Sugar | N/A | N/A | N/A | 100 | 90
+Protein | N/A | N/A | N/A | N/A | 50
+Salt | N/A | N/A | N/A | N/A | 6
+Energy (kCal) | N/A | N/A | N/A | N/A | 2000
+Energy (kj) | N/A | N/A | N/A | N/A | 8400
