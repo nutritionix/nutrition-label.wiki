@@ -12,6 +12,7 @@ The formula used is:
 
 * For the `Daily Value`, see the table below ([reference 1](https://www.fda.gov/Food/GuidanceRegulation/GuidanceDocumentsRegulatoryInformation/LabelingNutrition/ucm064928.htm) 
 , [reference 2](https://github.com/mattsilvllc/Nutritionix-Yii/issues/3511))
+, [reference 3](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)
 
 Nutrition Attribute | Legacy DV | 2018 DV | Canada DV | Canada 2018 DV | UK DV
 --- | --- | --- | --- | --- | ---
