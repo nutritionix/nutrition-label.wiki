@@ -76,18 +76,7 @@ protein | rounded to the nearest one if greater than or equal to 10g | > or = 1g
 &nbsp; | to the nearest 0.1g if <10g and >0.5g | < 1g - express as "Contains less than 1g" OR "less than 1g"
 &nbsp; | and listed as <0.5g if <0.5g and >0g | < 0.5g - express as zero
 &nbsp; | &nbsp; | &nbsp;
-vitamin a | **not applicable** | >=50 - round to the nearest **ten**
-(**not applicable on the 2018 label**) | &nbsp; | <50 - round to the nearest **five**
-&nbsp; | &nbsp; | <10 - round to the nearest **two**
-&nbsp; | &nbsp; | &nbsp;
-vitamin c | **not applicable** | >=50 - round to the nearest **ten**
-(**not applicable on the 2018 label**) | &nbsp; | <50 - round to the nearest **five**
-&nbsp; | &nbsp; | <10 - round to the nearest **two**
-&nbsp; | &nbsp; | &nbsp;
-calcium | **not applicable** | >=50 - round to the nearest **ten**
-(**not applicable on the 2018 label**) | &nbsp; | <50 - round to the nearest **five**
-&nbsp; | &nbsp; | <10 - round to the nearest **two**
-&nbsp; | &nbsp; | &nbsp;
-iron | **not applicable** | >=50 - round to the nearest **ten**
-(**not applicable on the 2018 label**) | &nbsp; | <50 - round to the nearest **five**
-&nbsp; | &nbsp; | <10 - round to the nearest **two**
+vitamin a / vitamin c / vitamin d / iron / calcium | **not applicable** | >50 - round to the nearest **ten**
+&nbsp; | &nbsp; | <=50 - round to the nearest **five**
+&nbsp; | &nbsp; | <=10 - round to the nearest **two**
+&nbsp; | &nbsp; | <1 express as **zero**
